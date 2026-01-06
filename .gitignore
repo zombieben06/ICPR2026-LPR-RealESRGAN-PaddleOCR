@@ -1,0 +1,12 @@
+# Bỏ qua thư mục môi trường ảo
+venv/
+.venv/
+env/
+
+# Bỏ qua các file đệm Python
+__pycache__/
+*.pyc
+
+# Bỏ qua các thư mục kết quả/log 
+results/
+logs/
